@@ -33,29 +33,26 @@ let armedEver = false;
 let alreadyLoaded = false;
 const params = new URLSearchParams(location.search);
 
-function hostOk() {
+function updateStatus(message, color) {
   var m = document.getElementById("state");
   if (m) {
-    m.innerHTML = "GoldHEN Loaded EXIT NOW <br>تم تفعيل جولد هين بنجاح...يمكنك الآن إغلاق المتصفح";
-	m.style.setProperty("color", "yellow", "important"); 
+    m.innerHTML = message;
+    m.style.setProperty("color", color || "yellow", "important");
   }
+}
+
+function hostOk() {
+  updateStatus("GoldHEN Loaded EXIT NOW <br>تم تفعيل جولد هين بنجاح...يمكنك الآن إغلاق المتصفح", "lightgreen");
 }
 
 function hostFail() {
-  var m = document.getElementById("state");
-  if (m) {
-      m.innerHTML = "Failed to Load! Restart Your Console<br>فشل تفعيل جولد هين! أعد تشغيل البلايستيشن وحاول مرة أخرى";
-    m.style.setProperty("color", "yellow", "important"); 
-  }
+  updateStatus("Failed to Load! Restart Your Console<br>فشل تفعيل جولد هين! أعد تشغيل البلايستيشن وحاول مرة أخرى", "red");
 }
 
 function hostAlready() {
-  var m = document.getElementById("state");
-  if (m) {
-    m.innerHTML = "GoldHEN is Already Loaded Press EXIT NOW<br>تم تفعيل جولد هين مسبقا...يمكنك الآن إغلاق المتصفح";
-    m.style.setProperty("color", "yellow", "important"); 
-  }
+  updateStatus("GoldHEN is Already Loaded Press EXIT NOW<br>تم تفعيل جولد هين مسبقا...يمكنك الآن إغلاق المتصفح", "yellow");
 }
+
 
 
 
