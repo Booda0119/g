@@ -24,21 +24,16 @@
   box-sizing: border-box;
 }
 html, body {
-    margin: 0;
-    padding: 0;
-    background-image: url('image.webp');
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-position: center center;
-    background-size: 100% 100%;
-    overflow: hidden;
-    background-color: #252526;
-    color: #1f1f1f;
-        font:
-          15px/1.45 "Segoe UI",
-          system-ui,
-          sans-serif;
-
+  margin: 0;
+  padding: 0;
+  background-image: url('image.webp');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 100% 100%;
+  overflow: hidden;
+  background-color: #252526;
+  color: #1f1f1f;
+  font: 15px/1.45 "Segoe UI", system-ui, sans-serif;
 }
 #brand {
   display: flex;
@@ -46,7 +41,6 @@ html, body {
   justify-content: center;
   gap: 12px;
   padding: 20px 15px;
- 
 }
 #brand img {
   width: 160px;
@@ -94,7 +88,6 @@ body.done #msg {
   font-weight: 700;
   letter-spacing: 2px;
 }
-/* EXPANDED CONTAINER WIDTH: Increased max-width to 700px for wide screen real estate */
 #wrap {
   position: fixed !important;
   top: 55% !important;
@@ -111,21 +104,17 @@ body.done #msg {
   align-items: center !important;
   justify-content: center !important;
 }
-/* ACTIVE ENGINE STEP STATUS */
 #state {
   display: block !important;
-  font-size: 15px !important;
+  font-size: 16px !important;
+  line-height: 1.6 !important;
   color: var(--bright) !important;
   font-weight: 700 !important;
-  text-transform: uppercase !important;
-  white-space: nowrap !important;
-  overflow: hidden !important;
-  text-overflow: ellipsis !important;
+  white-space: normal !important;
   margin-top: 12px !important;
   width: 100% !important;
   text-align: center !important;
 }
-/* EXPANDED WINDOW HEIGHT: Double the old size (240px) to see far more layout history rows */
 #out {
   display: block !important;
   font: 12px/1.45 var(--mono) !important;
@@ -134,9 +123,9 @@ body.done #msg {
   word-break: break-all !important;
   text-align: left !important;
   width: 100% !important;
-  height: 240px !important; /* Increased from 120px */
-  max-height: 240px !important; /* Increased from 120px */
-  min-height: 240px !important; /* Increased from 120px */
+  height: 240px !important;
+  max-height: 240px !important;
+  min-height: 240px !important;
   overflow-y: auto !important;
   background: rgba(17, 21, 27, 0.5) !important;
   border: 1px solid var(--line) !important;
@@ -144,7 +133,6 @@ body.done #msg {
   padding: 12px 14px !important;
   margin: 0 auto !important;
 }
-/* FIXED TV SAFE SCREEN POSITION FOR CONTACTS BANNER */
 .contact-box {
   position: fixed !important;
   bottom: 50px !important;
@@ -168,9 +156,13 @@ body.done #msg {
 body.log .contact-box {
   display: inline-block !important;
 }
-#txt { font-size: 30px; font-weight: 700; margin: 0 0 8px; display: block; }
-
-/* Full page debug mode handler overrides updated to reflect the new expanded size profiles */
+#txt { 
+  font-size: 30px; 
+  font-weight: 700; 
+  margin: 0 0 8px; 
+  display: block; 
+  color: #ffffff;
+}
 body.log #wrap {
   position: fixed !important;
   top: 55% !important;
@@ -183,9 +175,8 @@ body.log #wrap {
 body.log #state {
   text-align: center !important;
   font-size: 20px !important;
-  white-space: nowrap !important;
-  overflow: hidden !important;
-  text-overflow: ellipsis !important;
+  line-height: 1.6 !important;
+  white-space: normal !important;
   margin-top: 12px !important;
 }
 body.log #out {
@@ -224,24 +215,20 @@ code { color: #9fb3d0; }
 </head>
 <body>
 <div id="brand">
-<img src="logo_raw.png" alt="" width="28" height="28">
-</div>
-<div id="brand">
-<b>AJZA ALHASB JAILBREAK</b>
+  <img src="logo_raw.png" alt="" width="28" height="28">
+  <b>AJZA ALHASB JAILBREAK</b>
 </div>
 <div id="ramBox">RAM: checking...</div>
 <div id="msg">Restart your console</div>
-<!-- Centered status and expanded layout scrollable log box panel -->
+
 <div id="wrap">
-<br><br>
-<div id="out"></div>
-<br>
-<div id="state"></div>
-<br>
-<div id="txt">أجزاء الحاسب</div>
+  <div id="out"></div>
+  <div id="state"></div>
+  <div id="txt">أجزاء الحاسب</div>
 </div>
+
 <div class="contact-box">
-<div class="contact-number">0558028009</div>
+  <div class="contact-number">0558028009</div>
 </div>
 
 <script type="module">
